@@ -1,0 +1,29 @@
+{
+  "devDependencies": {
+    "@types/lodash": "^4.14.200",
+    "@types/react": "^18.0.0",
+    "@types/react-dom": "^19.2.2",
+    "@types/react-lazylog": "^4.5.1",
+    "@umijs/plugins": "^4.3.17",
+    "typescript": "^5.9.3"
+  },
+  "name": "@tmgg/tmgg-system-ureport",
+  "files": [
+    "src/*"
+  ],
+  "main": "src/index.js",
+  "scripts": {
+    "dev-ureport": "umi dev"
+  },
+  "version": "2.0.4-beta.6",
+  "peerDependencies": {
+    "@ant-design/icons": "^5.4.0",
+    "@ant-design/v5-patch-for-react-19": "^1.0.3",
+    "@tmgg/tmgg-base": "workspace:*",
+    "@tmgg/tmgg-system": "workspace:*",
+    "antd": "^5.20.3",
+    "react": "^19.0.0",
+    "react-dom": "^19.0.0",
+    "umi": "^4.0.0"
+  }
+}
