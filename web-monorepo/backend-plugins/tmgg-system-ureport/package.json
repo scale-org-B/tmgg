@@ -5,7 +5,7 @@
     "@types/react-dom": "^19.2.2",
     "@types/react-lazylog": "^4.5.1",
     "@umijs/plugins": "^4.3.17",
-    "typescript": "^5.9.3"
+    "typescript": "^7.1.2"
   },
   "name": "@tmgg/tmgg-system-ureport",
   "files": [
